@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Pesan Interaktif</title>
+<style>
+body{
+    font-family: Arial;
+    text-align: center;
+    margin-top: 50px;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    background: #b30000;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #800000;
+}
+
+#pesan{
+    margin-top: 20px;
+    font-size: 18px;
+    color: #333;
+}
+</style>
+</head>
+<body>
+
+<h1>Aku mau ngomong sesuatu</h1>
+<button onclick="tampilkanPesan()">Tekan Aku</button>
+
+<div id="pesan"></div>
+
+<script>
+function tampilkanPesan(){
+    document.getElementById("pesan").innerHTML = "Nanti makan yang enak ya 🍔🍕";
+}
+</script>
+
+</body>
+</html>
